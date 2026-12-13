@@ -1,8 +1,3 @@
-Copy everything below directly into your README.md file.
-
-markdown
-
-
 # Gemini Chained Video Generation 🎬
 
 A Python-based video generation pipeline powered by **Gemini Omni 1.2 Flash** and the Google Gen AI Interactions API.
